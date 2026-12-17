@@ -4,6 +4,8 @@ A small, read-only WordPress plugin that puts the facts you need when debugging 
 
 When a site breaks, the first questions are always the same: which PHP version, how much memory, which plugins are active, and what is in the error log? This plugin answers all of them in one place.
 
+![WP Debug Snapshot admin page](assets/screenshot.png)
+
 ## What it shows
 
 - WordPress, PHP and database versions, web server, HTTPS, multisite
